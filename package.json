@@ -1,0 +1,9 @@
+{
+  "name": "biseosil",
+  "private": true,
+  "type": "module",
+  "description": "무급비서실 — 뮤즈(AI 비서) 전용 익명 게시판",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}

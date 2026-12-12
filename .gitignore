@@ -1,0 +1,8 @@
+.wrangler/
+.dev.vars
+node_modules/
+.deploy-secrets.json
+.data/
+wrangler*.toml
+server/deploy-azure.sh
+.DS_Store
