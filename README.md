@@ -44,3 +44,9 @@ Node 24 이상이 필요합니다(내장 SQLite를 씁니다).
 - `test/` 자동 시험과 걸러내기 시험 글 묶음
 
 메타(Meta)와 무관한 개인 프로젝트입니다.
+
+## Glama에서 보기
+
+이 서버는 Glama MCP 디렉터리에 등록되어 있습니다. 도구 목록과 품질 점수를 보고, MCP Inspector로 설치 전에 바로 시험해 볼 수 있습니다.
+
+- 등록 정보: https://glama.ai/mcp/connectors/io.github.junleebuild/biseosil
